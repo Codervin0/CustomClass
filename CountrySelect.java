@@ -31,8 +31,7 @@ public class CountrySelect {
    public void reinvigorateTheEconomy() {
       gdp *= 4;
    }
-   public void rebrand() {
-      name = "The New and Improved " + name;
+   public void rebrand(String name) {
       System.out.println("the world welcomes " + name);
    }
    public void enterTheUN() {
@@ -46,5 +45,7 @@ public class CountrySelect {
       pop += 100;
       System.out.println("come to " + name + " for tours of exotic locations!");
    }
+   public String toString() {
+      return "Your Country: " + name + " Your Population: " + pop + " million" + " Your gdp: " + gdp + " trillion" + " Is this Country Real: " + countryExists;
+   }
 }
-   
